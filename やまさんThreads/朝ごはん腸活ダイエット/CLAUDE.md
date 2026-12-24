@@ -10,7 +10,8 @@ Threads チャンネル「朝ごはん腸活ダイエット」の作業フォル
 | チャンネルの設定(コンセプト・口調・導線) | `01_プロフィール.md` に追記・更新 | — |
 | 避ける表現 | `02_NG表現リスト.md` に追記 | — |
 | 運用中に増えるルール | `rules.md` に1行ずつ追記(利用者の確認後) | — |
-| 投稿の下書き・採点結果 | `投稿/` | `YYYY-MM-DD_テーマ.md`、週まとめは `YYYY-MM-DD_N週目_下書き.md` |
+| 投稿の下書き・採点結果 | `投稿/` | 1週間分は `YYYY-MM-DD_週間スケジュール.md`(日付は木曜)、単発は `YYYY-MM-DD_テーマ.md` |
+| チェック用などのスクリプト | `tools/` | `check_posts.py` |
 | 投稿後の反応の記録 | `投稿/反応ログ.md` に追記 | — |
 | YouTube などの調査 | `research/youtube/YYYY-MM-DD_テーマ/`、まとめは `research/youtube/YYYY-MM-DD_report.md` | — |
 | 新しく作ったスキル | `.claude/skills/スキル名/SKILL.md` | 英小文字とハイフン(例 `weekly-report`) |
